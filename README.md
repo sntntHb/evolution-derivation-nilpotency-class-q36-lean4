@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](EvolutionDerivationObstruction.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Unsolved Science PR #5000](https://img.shields.io/badge/Unsolved%20Science-PR%20%235000-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5000)
 
 Machine-checked standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports) resolution of the explicit nilpotent/solvable realization subquestion of **Question 36 (`q:der`, Realisation of derivation algebras)** from:
 
