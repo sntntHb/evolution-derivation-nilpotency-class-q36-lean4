@@ -1,0 +1,28 @@
+{
+  "title": "Formal Resolution of Question 36 Nilpotent/Solvable Realization Subquestion (arXiv:2610.22248): Sharp Nilpotency-Class Bound for Derivation Algebras of Evolution Algebras",
+  "description": "<p>This work resolves the nilpotent and solvable realization subquestion of Question 36 (<em>Realisation of derivation algebras</em>; FORM-20857) from I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em> (arXiv:2610.22248, 2026), asking whether every nilpotent or solvable finite-dimensional Lie algebra can be realized as Der(<em>A</em>) for an evolution algebra <em>A</em>. (The remaining classification subquestions of Question 36 remain open.)</p><p>We prove the answer is negative for both nilpotent and solvable Lie algebras via a sharp structural bound. First, over any algebraically closed field <em>K</em> of characteristic 0 (and hence over every characteristic-0 field by flat base change), if Der(<em>A</em>) is nilpotent for a finite-dimensional evolution <em>K</em>-algebra <em>A</em>, then Der(<em>A</em>) has nilpotency class at most 3: [[[<em>D</em>₁, <em>D</em>₂], <em>D</em>₃], <em>D</em>₄] = 0 for all derivations <em>D</em>ᵢ ∈ Der(<em>A</em>). Consequently, the 5-dimensional nilpotent (hence solvable) filiform Lie algebra 𝔣₅ of class 4 is never isomorphic to Der(<em>A</em>) for any finite-dimensional evolution <em>K</em>-algebra <em>A</em>. Second, we prove the bound ≤ 3 is sharp over every characteristic-0 field by constructing an explicit 8-dimensional ℚ-rational evolution algebra whose 8-dimensional nilpotent derivation algebra has exact nilpotency class 3 (lower central series dimensions 8 &gt; 4 &gt; 2 &gt; 0).</p><p>All theorems and witnesses are verified in <code>EvolutionDerivationObstruction.lean</code> (5,412 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only standard axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>), with a stdlib-only Python verifier (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/evolution-derivation-nilpotency-class-q36-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "derivation algebras",
+    "nilpotent Lie algebras",
+    "solvable Lie algebras",
+    "nilpotency class",
+    "non-associative algebras"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

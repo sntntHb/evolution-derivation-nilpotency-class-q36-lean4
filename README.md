@@ -1,6 +1,6 @@
 # Sharp Nilpotency-Class Bound for Derivation Algebras of Evolution Algebras (`arXiv:2610.22248`, Question 36, Lean 4)
 
-[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542695.svg)](https://doi.org/10.5281/zenodo.25542695)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](EvolutionDerivationObstruction.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Unsolved Science PR #5000](https://img.shields.io/badge/Unsolved%20Science-PR%20%235000-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5000)
@@ -45,3 +45,9 @@ Verbatim statement of **Question 36 (`q:der`, Realisation of derivation algebras
 lean EvolutionDerivationObstruction.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542695](https://doi.org/10.5281/zenodo.25542695)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542694](https://doi.org/10.5281/zenodo.25542694)
+- **Zenodo Record:** https://zenodo.org/record/25542695
